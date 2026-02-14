@@ -1,0 +1,869 @@
+
+======================================================================
+Campaign: 500 G-PMAX | BASELINE PERFORMERS | tROAS | $225>$275 Dec 8, target $325 baseline was $225 | US (Status: ENABLED)
+======================================================================
+
+  Asset Group: BASELINE 500 PMax SKUs | Asset Group 2 (Status: ENABLED)
+  --------------------------------------------------
+    [HEADLINE] (ENABLED) Owl & Goose Gifts
+    [HEADLINE] (ENABLED) Online Toy Store
+    [HEADLINE] (ENABLED) So Many Squishmallows In Stock
+    [HEADLINE] (ENABLED) Buy Squishables
+    [HEADLINE] (ENABLED) Family Toy Store
+    [HEADLINE] (ENABLED) Great plush toys
+    [HEADLINE] (ENABLED) U.S. Orders Ship Free-$100+
+    [HEADLINE] (ENABLED) Shop Huge Squishmallow Store.
+    [HEADLINE] (ENABLED) Offering Ton - Cute Plush Toys
+    [HEADLINE] (ENABLED) We Have Unbeatable Selection.
+    [HEADLINE] (ENABLED) Get Your New Favorite Plush.
+    [HEADLINE] (ENABLED) It's Squishmallow Season Here
+    [HEADLINE] (ENABLED) Massive Selection-Squishmallow
+    [HEADLINE] (ENABLED) Grab The Perfect Plush Now.
+    [HEADLINE] (ENABLED) Join Our Rewards Program
+    [HEADLINE] (ENABLED) Browse Squishmallow Collection
+    [HEADLINE] (ENABLED) Take 10% Off Your First Order
+    [HEADLINE] (ENABLED) It's Cuteness Overload Here
+    [HEADLINE] (ENABLED) Your Squishmallow Is Here.
+    [HEADLINE] (ENABLED) Buy Squishmallows online
+    [HEADLINE] (ENABLED) Shop for Squishmallows
+    [HEADLINE] (ENABLED) Shop Top Squishmallow Store.
+    [LONG_HEADLINE] (ENABLED) Online Toy Store and Your Home for Squishmallows
+    [LONG_HEADLINE] (ENABLED) Squishmallows, Squishables, Warmies, and Pusheen
+    [LONG_HEADLINE] (ENABLED) Shop online at Owl & Goose Gifts
+    [LONG_HEADLINE] (ENABLED) Owl & Goose Gifts - shop at family toy store selling Squishmallows and other fun gifts
+    [LONG_HEADLINE] (ENABLED) Small Town Shop With Big Time Savings At Owl and Goose Gifts
+    [LONG_HEADLINE] (ENABLED) Discover Owl & Goose Gifts - With Top Selection Of Squishmallows & So Much More. Shop Now.
+    [LONG_HEADLINE] (ENABLED) Find The Perfect Squishmallow Now - From One Of The Largest Squishmallow Shops Around.
+    [LONG_HEADLINE] (ENABLED) Shop A Massive Collection Of Squishmallows And Find Your Perfect Plush Now.
+    [DESCRIPTION] (ENABLED) Shop This Toy Superstore and Home for So Many Squishmallows
+    [DESCRIPTION] (ENABLED) We Are a Small Family Shop Selling Squishmallows and Many Fun Gift Products
+    [DESCRIPTION] (ENABLED) Welcome to Owl & Goose Gifts' Store.
+    [DESCRIPTION] (ENABLED) Discover Owl & Goose Gifts - With Big Selection Of Squishmallows & So Much More. Shop Now.
+    [DESCRIPTION] (ENABLED) Find New Perfect Squishmallow - From One Of The Largest Squishmallow Shops Around.
+    [MARKETING_IMAGE] (ENABLED) Image: unnamed (1)_1.9108.jpg (210 KB)
+      URL: https://tpc.googlesyndication.com/simgad/14517653403787420886
+    [MARKETING_IMAGE] (ENABLED) Image: unnamed (3).jpg_1.91:1 (44 KB)
+      URL: https://tpc.googlesyndication.com/simgad/598548027102108416
+    [MARKETING_IMAGE] (ENABLED) Image: image_picker_9BB18FA7-C3B7-4ABB-8A1D-D706E4285460-54075-000008A262AC55D0.jpg_1.91:1 (52 KB)
+      URL: https://tpc.googlesyndication.com/simgad/5907590002546255576
+    [MARKETING_IMAGE] (ENABLED) Image: unnamed (2).jpg_1.91:1 (203 KB)
+      URL: https://tpc.googlesyndication.com/simgad/7469888598316278136
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: 71A7XRZLY-L._AC_SX679_1024x1024.jpg (81 KB)
+      URL: https://tpc.googlesyndication.com/simgad/17221414464125126166
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: unnamed_1.jpg (590 KB)
+      URL: https://tpc.googlesyndication.com/simgad/114229285796960411
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: squishmallows-stuffedtoyeitan75inch-CDS11482246-1_e7963910-506d-41db-847c-a94fbaebc77d_1024x1024.jpg (33 KB)
+      URL: https://tpc.googlesyndication.com/simgad/6294011776860533406
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: unnamed (3)_1.jpg (59 KB)
+      URL: https://tpc.googlesyndication.com/simgad/14169425711031085056
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: unnamed (1)_1.jpg (262 KB)
+      URL: https://tpc.googlesyndication.com/simgad/2188167404937946392
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: image_picker_8EA97DB1-2432-4361-8F28-9F2AE658EBB9-54075-000008A262C2A3AD.jpg_1:1 (70 KB)
+      URL: https://tpc.googlesyndication.com/simgad/4022783120150461169
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: image_picker_09FC9C6B-B846-4846-9890-08AC6ECEAD96-54075-000008A262D6EF47.jpg_1:1 (119 KB)
+      URL: https://tpc.googlesyndication.com/simgad/12241466646914824152
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: image_picker_89D73025-8FE1-4403-ABE2-E77399F3B1E8-54075-000008A263014072.jpg_1:1 (94 KB)
+      URL: https://tpc.googlesyndication.com/simgad/1314229929732609012
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: image_picker_9BB18FA7-C3B7-4ABB-8A1D-D706E4285460-54075-000008A262AC55D0.jpg_1:1 (77 KB)
+      URL: https://tpc.googlesyndication.com/simgad/12688518412708926693
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: image_picker_2C9CFCE2-72A1-433B-B7E8-2FEE0EB4A87E-54075-000008A262B75D96.jpg_1:1 (77 KB)
+      URL: https://tpc.googlesyndication.com/simgad/12508793455174762539
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: image_picker_30A5B3BC-BC6E-4F63-9B69-270618406DA6-54075-000008A2628A76BD.jpg_1:1 (105 KB)
+      URL: https://tpc.googlesyndication.com/simgad/11633749799347141558
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: unnamed (2).jpg_1:1 (300 KB)
+      URL: https://tpc.googlesyndication.com/simgad/5679158205005823861
+    [LOGO] (ENABLED) Image: OG-LOGO-300px_1:1.png (20 KB)
+      URL: https://tpc.googlesyndication.com/simgad/8645972145629555404
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Massive Selection-Squishmallow
+      https://www.youtube.com/watch?v=kS3X6w-5Y5I
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Massive Selection-Squishmallow
+      https://www.youtube.com/watch?v=AYXUKKNZYmE
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Massive Selection-Squishmallow
+      https://www.youtube.com/watch?v=vedUt6_U_FU
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Massive Selection-Squishmallow
+      https://www.youtube.com/watch?v=Upsz80-DKBQ
+    [PORTRAIT_MARKETING_IMAGE] (ENABLED) Image: image_picker_9BB18FA7-C3B7-4ABB-8A1D-D706E4285460-54075-000008A262AC55D0.jpg_4:5 (71 KB)
+      URL: https://tpc.googlesyndication.com/simgad/16941470733999273501
+    [PORTRAIT_MARKETING_IMAGE] (ENABLED) Image: unnamed (2).jpg_4:5 (299 KB)
+      URL: https://tpc.googlesyndication.com/simgad/13014897111352065802
+    [PORTRAIT_MARKETING_IMAGE] (ENABLED) Image: unnamed (3).jpg_4:5 (56 KB)
+      URL: https://tpc.googlesyndication.com/simgad/14407855050732731516
+    [PORTRAIT_MARKETING_IMAGE] (ENABLED) Image: unnamed (1).jpg_4:5 (244 KB)
+      URL: https://tpc.googlesyndication.com/simgad/15235028503534890311
+    [BUSINESS_NAME] (ENABLED) Owl & Goose Gifts
+
+  Asset Group: Baseline 500 PMax SKUs | Asset Group 1 (Status: ENABLED)
+  --------------------------------------------------
+    [HEADLINE] (ENABLED) Get 10% Off Your First Order
+    [HEADLINE] (ENABLED) Online Toy Store
+    [HEADLINE] (ENABLED) More Squish for your Mallows
+    [HEADLINE] (ENABLED) Shop Huge Catalog-Squishmallow
+    [HEADLINE] (ENABLED) Shop A Ton Of Great Plush Toys
+    [HEADLINE] (ENABLED) With An Unbeatable Selection.
+    [HEADLINE] (ENABLED) Find Your New Favorite Plush.
+    [HEADLINE] (ENABLED) Here It's Squishmallow Season.
+    [HEADLINE] (ENABLED) Large Selection-Squishmallows
+    [HEADLINE] (ENABLED) Find The Perfect Plush Now.
+    [HEADLINE] (ENABLED) Sign Up For Rewards Program
+    [HEADLINE] (ENABLED) Shop Squishmallow Collection
+    [HEADLINE] (ENABLED) Experience Cuteness Overload.
+    [HEADLINE] (ENABLED) Discover Perfect Squishmallow
+    [HEADLINE] (ENABLED) So Many Squishmallows In Stock
+    [HEADLINE] (ENABLED) Free Shipping-US Orders-$100+
+    [HEADLINE] (ENABLED) Buy Squishables
+    [HEADLINE] (ENABLED) Family Toy Store
+    [HEADLINE] (ENABLED) Great plush toys
+    [HEADLINE] (ENABLED) Buy Squishmallows online
+    [HEADLINE] (ENABLED) Shop for Squishmallows
+    [LONG_HEADLINE] (ENABLED) Online Toy Store and Your Home for Squishmallows
+    [LONG_HEADLINE] (ENABLED) Owl & Goose Gifts - your small family toy store selling Squishmallows and other fun gifts
+    [LONG_HEADLINE] (ENABLED) Small Town Shop - Big Time Savings with Owl and Goose Gifts
+    [LONG_HEADLINE] (ENABLED) Discover Owl & Goose Gifts - Huge Selection Of Squishmallows & So Much More. Shop Now.
+    [LONG_HEADLINE] (ENABLED) Find Your Perfect Squishmallow Now - From One Of The Largest Squishmallow Shops Around.
+    [LONG_HEADLINE] (ENABLED) Shop Our Massive Collection Of Squishmallows And Find Your Perfect Plush Now.
+    [LONG_HEADLINE] (ENABLED) Squishmallows, Squishables, Warmies, and Pusheen
+    [LONG_HEADLINE] (ENABLED) Shop online at Owl & Goose Gifts
+    [DESCRIPTION] (ENABLED) Welcome to Owl & Goose Gifts
+    [DESCRIPTION] (ENABLED) We Are a Small Family Shop Selling Squishmallows and Other Fun Gift Products
+    [DESCRIPTION] (ENABLED) Shop This Toy Superstore and Your Home for Squishmallows
+    [DESCRIPTION] (ENABLED) Discover Owl & Goose Gifts - Huge Selection Of Squishmallows & So Much More. Shop Now.
+    [DESCRIPTION] (ENABLED) Find Your Perfect Squishmallow Now - From One Of The Largest Squishmallow Shops Around.
+    [MARKETING_IMAGE] (ENABLED) Image: unnamed (1)_1.9108.jpg (210 KB)
+      URL: https://tpc.googlesyndication.com/simgad/14517653403787420886
+    [MARKETING_IMAGE] (ENABLED) Image: unnamed (3).jpg_1.91:1 (43 KB)
+      URL: https://tpc.googlesyndication.com/simgad/12771598502389603875
+    [MARKETING_IMAGE] (ENABLED) Image: image_picker_9BB18FA7-C3B7-4ABB-8A1D-D706E4285460-54075-000008A262AC55D0.jpg_1.91:1 (54 KB)
+      URL: https://tpc.googlesyndication.com/simgad/868437132364447722
+    [MARKETING_IMAGE] (ENABLED) Image: unnamed (2).jpg_1.91:1 (203 KB)
+      URL: https://tpc.googlesyndication.com/simgad/10942633136804416312
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: 71A7XRZLY-L._AC_SX679_1024x1024.jpg (81 KB)
+      URL: https://tpc.googlesyndication.com/simgad/17221414464125126166
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: unnamed_1.jpg (590 KB)
+      URL: https://tpc.googlesyndication.com/simgad/114229285796960411
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: squishmallows-stuffedtoyeitan75inch-CDS11482246-1_e7963910-506d-41db-847c-a94fbaebc77d_1024x1024.jpg (33 KB)
+      URL: https://tpc.googlesyndication.com/simgad/6294011776860533406
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: unnamed (3)_1.jpg (59 KB)
+      URL: https://tpc.googlesyndication.com/simgad/14169425711031085056
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: unnamed (1)_1.jpg (262 KB)
+      URL: https://tpc.googlesyndication.com/simgad/2188167404937946392
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: image_picker_8EA97DB1-2432-4361-8F28-9F2AE658EBB9-54075-000008A262C2A3AD.jpg_1:1 (70 KB)
+      URL: https://tpc.googlesyndication.com/simgad/4022783120150461169
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: image_picker_09FC9C6B-B846-4846-9890-08AC6ECEAD96-54075-000008A262D6EF47.jpg_1:1 (119 KB)
+      URL: https://tpc.googlesyndication.com/simgad/12241466646914824152
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: image_picker_89D73025-8FE1-4403-ABE2-E77399F3B1E8-54075-000008A263014072.jpg_1:1 (94 KB)
+      URL: https://tpc.googlesyndication.com/simgad/1314229929732609012
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: image_picker_9BB18FA7-C3B7-4ABB-8A1D-D706E4285460-54075-000008A262AC55D0.jpg_1:1 (77 KB)
+      URL: https://tpc.googlesyndication.com/simgad/12688518412708926693
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: unnamed (2).jpg_1:1 (297 KB)
+      URL: https://tpc.googlesyndication.com/simgad/7373964521047224846
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: image_picker_2C9CFCE2-72A1-433B-B7E8-2FEE0EB4A87E-54075-000008A262B75D96.jpg_1:1 (77 KB)
+      URL: https://tpc.googlesyndication.com/simgad/12508793455174762539
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: image_picker_30A5B3BC-BC6E-4F63-9B69-270618406DA6-54075-000008A2628A76BD.jpg_1:1 (105 KB)
+      URL: https://tpc.googlesyndication.com/simgad/11633749799347141558
+    [LOGO] (ENABLED) Image: OG-LOGO-300px_1:1.png (20 KB)
+      URL: https://tpc.googlesyndication.com/simgad/8645972145629555404
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Shop A Ton Of Great Plush Toys
+      https://www.youtube.com/watch?v=DPWnBEm0TvQ
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Shop A Ton Of Great Plush Toys
+      https://www.youtube.com/watch?v=GLwgDGAGtiM
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Shop A Ton Of Great Plush Toys
+      https://www.youtube.com/watch?v=At-u8P78-ls
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Shop A Ton Of Great Plush Toys
+      https://www.youtube.com/watch?v=MEQDy9PQlxk
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Shop A Ton Of Great Plush Toys
+      https://www.youtube.com/watch?v=erEty7Yc_xg
+    [PORTRAIT_MARKETING_IMAGE] (ENABLED) Image: image_picker_9BB18FA7-C3B7-4ABB-8A1D-D706E4285460-54075-000008A262AC55D0.jpg_4:5 (71 KB)
+      URL: https://tpc.googlesyndication.com/simgad/16941470733999273501
+    [PORTRAIT_MARKETING_IMAGE] (ENABLED) Image: unnamed (2).jpg_4:5 (299 KB)
+      URL: https://tpc.googlesyndication.com/simgad/13014897111352065802
+    [PORTRAIT_MARKETING_IMAGE] (ENABLED) Image: unnamed (3).jpg_4:5 (56 KB)
+      URL: https://tpc.googlesyndication.com/simgad/14407855050732731516
+    [PORTRAIT_MARKETING_IMAGE] (ENABLED) Image: unnamed (1).jpg_4:5 (244 KB)
+      URL: https://tpc.googlesyndication.com/simgad/15235028503534890311
+    [BUSINESS_NAME] (ENABLED) Owl & Goose Gifts
+
+  Asset Group: Halloween | Active | Asset Group 3 (Status: ENABLED)
+  --------------------------------------------------
+    [HEADLINE] (ENABLED) Online Toy Store
+    [HEADLINE] (ENABLED) View Our Inventory Online
+    [HEADLINE] (ENABLED) Huge Range Of Products
+    [HEADLINE] (ENABLED) So Many Squishmallows In Stock
+    [HEADLINE] (ENABLED) Buy Squishables
+    [HEADLINE] (ENABLED) Family Toy Store
+    [HEADLINE] (ENABLED) Great plush toys
+    [HEADLINE] (ENABLED) Buy Squishmallows online
+    [HEADLINE] (ENABLED) Shop for Squishmallows
+    [HEADLINE] (ENABLED) Stuffed Toys & Gifts
+    [HEADLINE] (ENABLED) Plush Toys & Gifts
+    [HEADLINE] (ENABLED) Halloween Toys & Gifts
+    [HEADLINE] (ENABLED) Great Service
+    [HEADLINE] (ENABLED) Great Prices on Toys
+    [HEADLINE] (ENABLED) Unique Toys
+    [HEADLINE] (ENABLED) Perfect for All Ages
+    [HEADLINE] (ENABLED) Shop Our Huge Inventory
+    [HEADLINE] (ENABLED) Gifts for Everyone
+    [HEADLINE] (ENABLED) Shop New Arrivals
+    [HEADLINE] (ENABLED) High Quality Products
+    [HEADLINE] (ENABLED) Shop Our Plush Toys
+    [HEADLINE] (ENABLED) Halloween Squishmallows & More
+    [LONG_HEADLINE] (ENABLED) Online Toy Store and Your Home for Squishmallows
+    [LONG_HEADLINE] (ENABLED) Squishmallows, Squishables, Warmies, and Pusheen
+    [LONG_HEADLINE] (ENABLED) Shop online at Owl & Goose Gifts
+    [LONG_HEADLINE] (ENABLED) Spooktacular Halloween Toys & Gifts | Owl & Goose Gifts
+    [LONG_HEADLINE] (ENABLED) Plush toys for all ages and makes great companions
+    [LONG_HEADLINE] (ENABLED) Discover Spooky Halloween Toys & Gifts | Owl & Goose Gifts
+    [DESCRIPTION] (ENABLED) Find Your Perfect Squishmallow Now - From One Of The Largest Squishmallow Shops Around.
+    [DESCRIPTION] (ENABLED) Spooktacular Halloween toys & gifts at Owl & Goose Gifts!
+    [DESCRIPTION] (ENABLED) Plush toys for all ages and make great companions.
+    [DESCRIPTION] (ENABLED) Shop Our Wide Selection Of Stuffed Toys And Gifts.
+    [DESCRIPTION] (ENABLED) Discover the latest Halloween toys & gifts at Owl & Goose Gifts
+    [DESCRIPTION] (ENABLED) Your one-stop shop for all things cute and cuddly!
+    [MARKETING_IMAGE] (ENABLED) Image: Enhanced website image - 2024-09-12 10:35:26_0.712 (68 KB)
+      URL: https://tpc.googlesyndication.com/simgad/16045667548862214348
+    [MARKETING_IMAGE] (ENABLED) Image: Enhanced website image - 2024-09-12 10:35:26_0.712 (2) (38 KB)
+      URL: https://tpc.googlesyndication.com/simgad/6515570541234625357
+    [MARKETING_IMAGE] (ENABLED) Image: Website image - 2024-09-12 10:38:11_1.9108.069 (28 KB)
+      URL: https://tpc.googlesyndication.com/simgad/10192748994560877262
+    [MARKETING_IMAGE] (ENABLED) Image: image_picker_0034DD7B-A48C-4EB5-8FD3-7A6A4FA6E5F0-46997-00000A7595658C76.jpg_1.91:1 (69 KB)
+      URL: https://tpc.googlesyndication.com/simgad/13561764979338354169
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: Enhanced website image - 2024-09-12 10:35:26.712 (3) (67 KB)
+      URL: https://tpc.googlesyndication.com/simgad/16132580258402866105
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: image_picker_42FAFCDF-6432-4C3C-AA01-F7291D269AEC-46997-00000A759576381A.jpg_1:1 (46 KB)
+      URL: https://tpc.googlesyndication.com/simgad/1891266499987565446
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: Enhanced website image - 2024-09-12 10:35:26.712 (93 KB)
+      URL: https://tpc.googlesyndication.com/simgad/8380316867172668384
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: Enhanced website image - 2024-09-12 10:35:26.712 (2) (50 KB)
+      URL: https://tpc.googlesyndication.com/simgad/14034072583657478861
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: Website image - 2024-09-12 10:38:11.069 (40 KB)
+      URL: https://tpc.googlesyndication.com/simgad/908992676774054962
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: Website image - 2024-09-12 10:38:11.068 (2).jpg (148 KB)
+      URL: https://tpc.googlesyndication.com/simgad/10604821800528282655
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: image_picker_0034DD7B-A48C-4EB5-8FD3-7A6A4FA6E5F0-46997-00000A7595658C76.jpg_1:1 (90 KB)
+      URL: https://tpc.googlesyndication.com/simgad/8070482382120977422
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: image_picker_F0383987-ED03-4FE1-B037-81A2DA7A6D76-46997-00000A75956FF6E1.jpg_1:1 (113 KB)
+      URL: https://tpc.googlesyndication.com/simgad/16651306448882033054
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: image_picker_CED7AC81-315E-45AA-9C0F-EDE7B299E803-46997-00000A769FB141A3.jpg_1:1 (102 KB)
+      URL: https://tpc.googlesyndication.com/simgad/5447164231419468537
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: image_picker_E9184D99-1B10-461B-BFD9-1FBA833C97F9-46997-00000A75955E041A.jpg_1:1 (41 KB)
+      URL: https://tpc.googlesyndication.com/simgad/7050654228632691768
+    [LOGO] (ENABLED) Image: Website image - 2024-05-13 14:22:09.440_1:1.png (9 KB)
+      URL: https://tpc.googlesyndication.com/simgad/7753713853116365970
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Halloween Squishmallows & More
+      https://www.youtube.com/watch?v=ckQJer0W-BU
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Halloween Squishmallows & More
+      https://www.youtube.com/watch?v=KTjMbgPT-eU
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Halloween Squishmallows & More
+      https://www.youtube.com/watch?v=Bb63hOyWyDY
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Halloween Squishmallows & More
+      https://www.youtube.com/watch?v=3lad6wemDIc
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Halloween Squishmallows & More
+      https://www.youtube.com/watch?v=p1paIVKjZS4
+    [PORTRAIT_MARKETING_IMAGE] (ENABLED) Image: Enhanced website image - 2024-09-12 10:35:26_0.712 (2) (50 KB)
+      URL: https://tpc.googlesyndication.com/simgad/8042424758251899560
+    [PORTRAIT_MARKETING_IMAGE] (ENABLED) Image: image_picker_0034DD7B-A48C-4EB5-8FD3-7A6A4FA6E5F0-46997-00000A7595658C76.jpg_4:5 (86 KB)
+      URL: https://tpc.googlesyndication.com/simgad/2941425165595303239
+    [PORTRAIT_MARKETING_IMAGE] (ENABLED) Image: Website image - 2024-09-12 10:38:11_0.8.069 (42 KB)
+      URL: https://tpc.googlesyndication.com/simgad/16738829329031085434
+    [PORTRAIT_MARKETING_IMAGE] (ENABLED) Image: Enhanced website image - 2024-09-12 10:35:26_0.712 (102 KB)
+      URL: https://tpc.googlesyndication.com/simgad/1019787308363226977
+    [PORTRAIT_MARKETING_IMAGE] (ENABLED) Image: image_picker_5B3F8020-4F1E-40BF-986F-FFC5EB967779-46997-00000A75957CE1CB.jpg (89 KB)
+      URL: https://tpc.googlesyndication.com/simgad/7501072581612265407
+    [PORTRAIT_MARKETING_IMAGE] (ENABLED) Image: image_picker_2AA471C8-B011-43BA-A808-1648A555BA5F-46997-00000A75959E1874.jpg_4:5 (366 KB)
+      URL: https://tpc.googlesyndication.com/simgad/7038522233370914315
+    [BUSINESS_NAME] (ENABLED) Owl & Goose Gifts
+
+======================================================================
+Campaign: 510 G-PMAX | HOT JAZWARE PERFORMERS | MCVAL | $125 | US (Status: ENABLED)
+======================================================================
+
+  Asset Group: Baseline 510 PMax | Asset Group 1 (Status: ENABLED)
+  --------------------------------------------------
+    [HEADLINE] (ENABLED) Get 10% Off Your First Order
+    [HEADLINE] (ENABLED) More Squish for your Mallows
+    [HEADLINE] (ENABLED) Shop Huge Catalog-Squishmallow
+    [HEADLINE] (ENABLED) Shop A Ton Of Great Plush Toys
+    [HEADLINE] (ENABLED) With An Unbeatable Selection.
+    [HEADLINE] (ENABLED) Find Your New Favorite Plush.
+    [HEADLINE] (ENABLED) Here It's Squishmallow Season.
+    [HEADLINE] (ENABLED) Large Selection-Squishmallows
+    [HEADLINE] (ENABLED) Find The Perfect Plush Now.
+    [HEADLINE] (ENABLED) Sign Up For Rewards Program
+    [HEADLINE] (ENABLED) Shop Squishmallow Collection
+    [HEADLINE] (ENABLED) Experience Cuteness Overload.
+    [HEADLINE] (ENABLED) Discover Perfect Squishmallow
+    [HEADLINE] (ENABLED) So Many Squishmallows In Stock
+    [HEADLINE] (ENABLED) Free Shipping-US Orders-$100+
+    [LONG_HEADLINE] (ENABLED) Owl & Goose Gifts - your small family toy store selling Squishmallows and other fun gifts
+    [LONG_HEADLINE] (ENABLED) Small Town Shop - Big Time Savings with Owl and Goose Gifts
+    [LONG_HEADLINE] (ENABLED) Discover Owl & Goose Gifts - Huge Selection Of Squishmallows & So Much More. Shop Now.
+    [LONG_HEADLINE] (ENABLED) Find Your Perfect Squishmallow Now - From One Of The Largest Squishmallow Shops Around.
+    [LONG_HEADLINE] (ENABLED) Shop Our Massive Collection Of Squishmallows And Find Your Perfect Plush Now.
+    [DESCRIPTION] (ENABLED) Welcome to Owl & Goose Gifts
+    [DESCRIPTION] (ENABLED) We Are a Small Family Shop Selling Squishmallows and Other Fun Gift Products
+    [DESCRIPTION] (ENABLED) Shop This Toy Superstore and Your Home for Squishmallows
+    [DESCRIPTION] (ENABLED) Discover Owl & Goose Gifts - Huge Selection Of Squishmallows & So Much More. Shop Now.
+    [DESCRIPTION] (ENABLED) Find Your Perfect Squishmallow Now - From One Of The Largest Squishmallow Shops Around.
+    [MARKETING_IMAGE] (ENABLED) Image: unnamed (1)_1.9108.jpg (210 KB)
+      URL: https://tpc.googlesyndication.com/simgad/14517653403787420886
+    [MARKETING_IMAGE] (ENABLED) Image: unnamed (3).jpg_1.91:1 (43 KB)
+      URL: https://tpc.googlesyndication.com/simgad/12771598502389603875
+    [MARKETING_IMAGE] (ENABLED) Image: image_picker_9BB18FA7-C3B7-4ABB-8A1D-D706E4285460-54075-000008A262AC55D0.jpg_1.91:1 (54 KB)
+      URL: https://tpc.googlesyndication.com/simgad/868437132364447722
+    [MARKETING_IMAGE] (ENABLED) Image: unnamed (2).jpg_1.91:1 (203 KB)
+      URL: https://tpc.googlesyndication.com/simgad/10942633136804416312
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: 71A7XRZLY-L._AC_SX679_1024x1024.jpg (81 KB)
+      URL: https://tpc.googlesyndication.com/simgad/17221414464125126166
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: unnamed_1.jpg (590 KB)
+      URL: https://tpc.googlesyndication.com/simgad/114229285796960411
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: squishmallows-stuffedtoyeitan75inch-CDS11482246-1_e7963910-506d-41db-847c-a94fbaebc77d_1024x1024.jpg (33 KB)
+      URL: https://tpc.googlesyndication.com/simgad/6294011776860533406
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: unnamed (3)_1.jpg (59 KB)
+      URL: https://tpc.googlesyndication.com/simgad/14169425711031085056
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: unnamed (1)_1.jpg (262 KB)
+      URL: https://tpc.googlesyndication.com/simgad/2188167404937946392
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: image_picker_8EA97DB1-2432-4361-8F28-9F2AE658EBB9-54075-000008A262C2A3AD.jpg_1:1 (70 KB)
+      URL: https://tpc.googlesyndication.com/simgad/4022783120150461169
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: image_picker_09FC9C6B-B846-4846-9890-08AC6ECEAD96-54075-000008A262D6EF47.jpg_1:1 (119 KB)
+      URL: https://tpc.googlesyndication.com/simgad/12241466646914824152
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: image_picker_89D73025-8FE1-4403-ABE2-E77399F3B1E8-54075-000008A263014072.jpg_1:1 (94 KB)
+      URL: https://tpc.googlesyndication.com/simgad/1314229929732609012
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: image_picker_9BB18FA7-C3B7-4ABB-8A1D-D706E4285460-54075-000008A262AC55D0.jpg_1:1 (77 KB)
+      URL: https://tpc.googlesyndication.com/simgad/12688518412708926693
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: unnamed (2).jpg_1:1 (297 KB)
+      URL: https://tpc.googlesyndication.com/simgad/7373964521047224846
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: image_picker_2C9CFCE2-72A1-433B-B7E8-2FEE0EB4A87E-54075-000008A262B75D96.jpg_1:1 (77 KB)
+      URL: https://tpc.googlesyndication.com/simgad/12508793455174762539
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: image_picker_30A5B3BC-BC6E-4F63-9B69-270618406DA6-54075-000008A2628A76BD.jpg_1:1 (105 KB)
+      URL: https://tpc.googlesyndication.com/simgad/11633749799347141558
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Shop A Ton Of Great Plush Toys
+      https://www.youtube.com/watch?v=Mkv6ppK1_Z8
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Shop A Ton Of Great Plush Toys
+      https://www.youtube.com/watch?v=fK0dbc2K9E4
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Shop A Ton Of Great Plush Toys
+      https://www.youtube.com/watch?v=6OLXFZOHYpU
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Shop A Ton Of Great Plush Toys
+      https://www.youtube.com/watch?v=ILrqOJqSSk0
+    [PORTRAIT_MARKETING_IMAGE] (ENABLED) Image: image_picker_9BB18FA7-C3B7-4ABB-8A1D-D706E4285460-54075-000008A262AC55D0.jpg_4:5 (71 KB)
+      URL: https://tpc.googlesyndication.com/simgad/16941470733999273501
+    [PORTRAIT_MARKETING_IMAGE] (ENABLED) Image: unnamed (2).jpg_4:5 (299 KB)
+      URL: https://tpc.googlesyndication.com/simgad/13014897111352065802
+    [PORTRAIT_MARKETING_IMAGE] (ENABLED) Image: unnamed (3).jpg_4:5 (56 KB)
+      URL: https://tpc.googlesyndication.com/simgad/14407855050732731516
+    [PORTRAIT_MARKETING_IMAGE] (ENABLED) Image: unnamed (1).jpg_4:5 (244 KB)
+      URL: https://tpc.googlesyndication.com/simgad/15235028503534890311
+
+======================================================================
+Campaign: 520 G-PMAX | PERF TEST REFUGEES | tROAS | to $125 Dec 7 TARGET $150 was $90 | US (Status: ENABLED)
+======================================================================
+
+  Asset Group: Asset Group 1 (Status: ENABLED)
+  --------------------------------------------------
+    [HEADLINE] (ENABLED) So Many Squishmallows In Stock
+    [HEADLINE] (ENABLED) U.S. Orders Ship Free-$100+
+    [HEADLINE] (ENABLED) Shop Huge Squishmallow Store.
+    [HEADLINE] (ENABLED) Offering Ton - Cute Plush Toys
+    [HEADLINE] (ENABLED) We Have Unbeatable Selection.
+    [HEADLINE] (ENABLED) Get Your New Favorite Plush.
+    [HEADLINE] (ENABLED) It's Squishmallow Season Here
+    [HEADLINE] (ENABLED) Massive Selection-Squishmallow
+    [HEADLINE] (ENABLED) Grab The Perfect Plush Now.
+    [HEADLINE] (ENABLED) Join Our Rewards Program
+    [HEADLINE] (ENABLED) Browse Squishmallow Collection
+    [HEADLINE] (ENABLED) Take 10% Off Your First Order
+    [HEADLINE] (ENABLED) It's Cuteness Overload Here
+    [HEADLINE] (ENABLED) Your Squishmallow Is Here.
+    [HEADLINE] (ENABLED) Shop Top Squishmallow Store.
+    [LONG_HEADLINE] (ENABLED) Owl & Goose Gifts - shop at family toy store selling Squishmallows and other fun gifts
+    [LONG_HEADLINE] (ENABLED) Small Town Shop With Big Time Savings At Owl and Goose Gifts
+    [LONG_HEADLINE] (ENABLED) Discover Owl & Goose Gifts - With Top Selection Of Squishmallows & So Much More. Shop Now.
+    [LONG_HEADLINE] (ENABLED) Find The Perfect Squishmallow Now - From One Of The Largest Squishmallow Shops Around.
+    [LONG_HEADLINE] (ENABLED) Shop A Massive Collection Of Squishmallows And Find Your Perfect Plush Now.
+    [DESCRIPTION] (ENABLED) Shop This Toy Superstore and Home for So Many Squishmallows
+    [DESCRIPTION] (ENABLED) We Are a Small Family Shop Selling Squishmallows and Many Fun Gift Products
+    [DESCRIPTION] (ENABLED) Welcome to Owl & Goose Gifts' Store.
+    [DESCRIPTION] (ENABLED) Discover Owl & Goose Gifts - With Big Selection Of Squishmallows & So Much More. Shop Now.
+    [DESCRIPTION] (ENABLED) Find New Perfect Squishmallow - From One Of The Largest Squishmallow Shops Around.
+    [MARKETING_IMAGE] (ENABLED) Image: unnamed (1)_1.9108.jpg (210 KB)
+      URL: https://tpc.googlesyndication.com/simgad/14517653403787420886
+    [MARKETING_IMAGE] (ENABLED) Image: unnamed (3).jpg_1.91:1 (44 KB)
+      URL: https://tpc.googlesyndication.com/simgad/598548027102108416
+    [MARKETING_IMAGE] (ENABLED) Image: image_picker_9BB18FA7-C3B7-4ABB-8A1D-D706E4285460-54075-000008A262AC55D0.jpg_1.91:1 (52 KB)
+      URL: https://tpc.googlesyndication.com/simgad/5907590002546255576
+    [MARKETING_IMAGE] (ENABLED) Image: unnamed (2).jpg_1.91:1 (203 KB)
+      URL: https://tpc.googlesyndication.com/simgad/7469888598316278136
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: 71A7XRZLY-L._AC_SX679_1024x1024.jpg (81 KB)
+      URL: https://tpc.googlesyndication.com/simgad/17221414464125126166
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: unnamed_1.jpg (590 KB)
+      URL: https://tpc.googlesyndication.com/simgad/114229285796960411
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: squishmallows-stuffedtoyeitan75inch-CDS11482246-1_e7963910-506d-41db-847c-a94fbaebc77d_1024x1024.jpg (33 KB)
+      URL: https://tpc.googlesyndication.com/simgad/6294011776860533406
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: unnamed (3)_1.jpg (59 KB)
+      URL: https://tpc.googlesyndication.com/simgad/14169425711031085056
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: unnamed (1)_1.jpg (262 KB)
+      URL: https://tpc.googlesyndication.com/simgad/2188167404937946392
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: image_picker_8EA97DB1-2432-4361-8F28-9F2AE658EBB9-54075-000008A262C2A3AD.jpg_1:1 (70 KB)
+      URL: https://tpc.googlesyndication.com/simgad/4022783120150461169
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: image_picker_09FC9C6B-B846-4846-9890-08AC6ECEAD96-54075-000008A262D6EF47.jpg_1:1 (119 KB)
+      URL: https://tpc.googlesyndication.com/simgad/12241466646914824152
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: image_picker_89D73025-8FE1-4403-ABE2-E77399F3B1E8-54075-000008A263014072.jpg_1:1 (94 KB)
+      URL: https://tpc.googlesyndication.com/simgad/1314229929732609012
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: image_picker_9BB18FA7-C3B7-4ABB-8A1D-D706E4285460-54075-000008A262AC55D0.jpg_1:1 (77 KB)
+      URL: https://tpc.googlesyndication.com/simgad/12688518412708926693
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: image_picker_2C9CFCE2-72A1-433B-B7E8-2FEE0EB4A87E-54075-000008A262B75D96.jpg_1:1 (77 KB)
+      URL: https://tpc.googlesyndication.com/simgad/12508793455174762539
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: image_picker_30A5B3BC-BC6E-4F63-9B69-270618406DA6-54075-000008A2628A76BD.jpg_1:1 (105 KB)
+      URL: https://tpc.googlesyndication.com/simgad/11633749799347141558
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: unnamed (2).jpg_1:1 (300 KB)
+      URL: https://tpc.googlesyndication.com/simgad/5679158205005823861
+    [LOGO] (ENABLED) Image: OG-LOGO-300px_1:1.png (20 KB)
+      URL: https://tpc.googlesyndication.com/simgad/8645972145629555404
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Massive Selection-Squishmallow
+      https://www.youtube.com/watch?v=px8T8oB5m14
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Massive Selection-Squishmallow
+      https://www.youtube.com/watch?v=3Ai7VXEr8ns
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Massive Selection-Squishmallow
+      https://www.youtube.com/watch?v=HCd0I2Kyans
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Massive Selection-Squishmallow
+      https://www.youtube.com/watch?v=xa1KZETvzko
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Massive Selection-Squishmallow
+      https://www.youtube.com/watch?v=6ZG54RHme0U
+    [PORTRAIT_MARKETING_IMAGE] (ENABLED) Image: image_picker_9BB18FA7-C3B7-4ABB-8A1D-D706E4285460-54075-000008A262AC55D0.jpg_4:5 (71 KB)
+      URL: https://tpc.googlesyndication.com/simgad/16941470733999273501
+    [PORTRAIT_MARKETING_IMAGE] (ENABLED) Image: unnamed (2).jpg_4:5 (299 KB)
+      URL: https://tpc.googlesyndication.com/simgad/13014897111352065802
+    [PORTRAIT_MARKETING_IMAGE] (ENABLED) Image: unnamed (3).jpg_4:5 (56 KB)
+      URL: https://tpc.googlesyndication.com/simgad/14407855050732731516
+    [PORTRAIT_MARKETING_IMAGE] (ENABLED) Image: unnamed (1).jpg_4:5 (244 KB)
+      URL: https://tpc.googlesyndication.com/simgad/15235028503534890311
+    [BUSINESS_NAME] (ENABLED) Owl & Goose Gifts
+
+  Asset Group: Assset Group 2 (Status: ENABLED)
+  --------------------------------------------------
+    [HEADLINE] (ENABLED) Get 10% Off Your First Order
+    [HEADLINE] (ENABLED) More Squish for your Mallows
+    [HEADLINE] (ENABLED) Shop Huge Catalog-Squishmallow
+    [HEADLINE] (ENABLED) Shop A Ton Of Great Plush Toys
+    [HEADLINE] (ENABLED) With An Unbeatable Selection.
+    [HEADLINE] (ENABLED) Find Your New Favorite Plush.
+    [HEADLINE] (ENABLED) Here It's Squishmallow Season.
+    [HEADLINE] (ENABLED) Large Selection-Squishmallows
+    [HEADLINE] (ENABLED) Find The Perfect Plush Now.
+    [HEADLINE] (ENABLED) Sign Up For Rewards Program
+    [HEADLINE] (ENABLED) Shop Squishmallow Collection
+    [HEADLINE] (ENABLED) Experience Cuteness Overload.
+    [HEADLINE] (ENABLED) Discover Perfect Squishmallow
+    [HEADLINE] (ENABLED) So Many Squishmallows In Stock
+    [HEADLINE] (ENABLED) Free Shipping-US Orders-$100+
+    [LONG_HEADLINE] (ENABLED) Owl & Goose Gifts - your small family toy store selling Squishmallows and other fun gifts
+    [LONG_HEADLINE] (ENABLED) Small Town Shop - Big Time Savings with Owl and Goose Gifts
+    [LONG_HEADLINE] (ENABLED) Discover Owl & Goose Gifts - Huge Selection Of Squishmallows & So Much More. Shop Now.
+    [LONG_HEADLINE] (ENABLED) Find Your Perfect Squishmallow Now - From One Of The Largest Squishmallow Shops Around.
+    [LONG_HEADLINE] (ENABLED) Shop Our Massive Collection Of Squishmallows And Find Your Perfect Plush Now.
+    [DESCRIPTION] (ENABLED) Welcome to Owl & Goose Gifts
+    [DESCRIPTION] (ENABLED) We Are a Small Family Shop Selling Squishmallows and Other Fun Gift Products
+    [DESCRIPTION] (ENABLED) Shop This Toy Superstore and Your Home for Squishmallows
+    [DESCRIPTION] (ENABLED) Discover Owl & Goose Gifts - Huge Selection Of Squishmallows & So Much More. Shop Now.
+    [DESCRIPTION] (ENABLED) Find Your Perfect Squishmallow Now - From One Of The Largest Squishmallow Shops Around.
+    [MARKETING_IMAGE] (ENABLED) Image: unnamed (1)_1.9108.jpg (210 KB)
+      URL: https://tpc.googlesyndication.com/simgad/14517653403787420886
+    [MARKETING_IMAGE] (ENABLED) Image: unnamed (3).jpg_1.91:1 (43 KB)
+      URL: https://tpc.googlesyndication.com/simgad/12771598502389603875
+    [MARKETING_IMAGE] (ENABLED) Image: image_picker_9BB18FA7-C3B7-4ABB-8A1D-D706E4285460-54075-000008A262AC55D0.jpg_1.91:1 (54 KB)
+      URL: https://tpc.googlesyndication.com/simgad/868437132364447722
+    [MARKETING_IMAGE] (ENABLED) Image: unnamed (2).jpg_1.91:1 (203 KB)
+      URL: https://tpc.googlesyndication.com/simgad/10942633136804416312
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: 71A7XRZLY-L._AC_SX679_1024x1024.jpg (81 KB)
+      URL: https://tpc.googlesyndication.com/simgad/17221414464125126166
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: unnamed_1.jpg (590 KB)
+      URL: https://tpc.googlesyndication.com/simgad/114229285796960411
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: squishmallows-stuffedtoyeitan75inch-CDS11482246-1_e7963910-506d-41db-847c-a94fbaebc77d_1024x1024.jpg (33 KB)
+      URL: https://tpc.googlesyndication.com/simgad/6294011776860533406
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: unnamed (3)_1.jpg (59 KB)
+      URL: https://tpc.googlesyndication.com/simgad/14169425711031085056
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: unnamed (1)_1.jpg (262 KB)
+      URL: https://tpc.googlesyndication.com/simgad/2188167404937946392
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: image_picker_8EA97DB1-2432-4361-8F28-9F2AE658EBB9-54075-000008A262C2A3AD.jpg_1:1 (70 KB)
+      URL: https://tpc.googlesyndication.com/simgad/4022783120150461169
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: image_picker_09FC9C6B-B846-4846-9890-08AC6ECEAD96-54075-000008A262D6EF47.jpg_1:1 (119 KB)
+      URL: https://tpc.googlesyndication.com/simgad/12241466646914824152
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: image_picker_89D73025-8FE1-4403-ABE2-E77399F3B1E8-54075-000008A263014072.jpg_1:1 (94 KB)
+      URL: https://tpc.googlesyndication.com/simgad/1314229929732609012
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: image_picker_9BB18FA7-C3B7-4ABB-8A1D-D706E4285460-54075-000008A262AC55D0.jpg_1:1 (77 KB)
+      URL: https://tpc.googlesyndication.com/simgad/12688518412708926693
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: unnamed (2).jpg_1:1 (297 KB)
+      URL: https://tpc.googlesyndication.com/simgad/7373964521047224846
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: image_picker_2C9CFCE2-72A1-433B-B7E8-2FEE0EB4A87E-54075-000008A262B75D96.jpg_1:1 (77 KB)
+      URL: https://tpc.googlesyndication.com/simgad/12508793455174762539
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: image_picker_30A5B3BC-BC6E-4F63-9B69-270618406DA6-54075-000008A2628A76BD.jpg_1:1 (105 KB)
+      URL: https://tpc.googlesyndication.com/simgad/11633749799347141558
+    [LOGO] (ENABLED) Image: OG-LOGO-300px_1:1.png (20 KB)
+      URL: https://tpc.googlesyndication.com/simgad/8645972145629555404
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Shop A Ton Of Great Plush Toys
+      https://www.youtube.com/watch?v=J735jTViLGA
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Shop A Ton Of Great Plush Toys
+      https://www.youtube.com/watch?v=jEE1_f_SVWM
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Shop A Ton Of Great Plush Toys
+      https://www.youtube.com/watch?v=I511IX1VkKY
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Shop A Ton Of Great Plush Toys
+      https://www.youtube.com/watch?v=Q7oZs3K3Rxw
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Shop A Ton Of Great Plush Toys
+      https://www.youtube.com/watch?v=hOB3Mat1-Y8
+    [PORTRAIT_MARKETING_IMAGE] (ENABLED) Image: image_picker_9BB18FA7-C3B7-4ABB-8A1D-D706E4285460-54075-000008A262AC55D0.jpg_4:5 (71 KB)
+      URL: https://tpc.googlesyndication.com/simgad/16941470733999273501
+    [PORTRAIT_MARKETING_IMAGE] (ENABLED) Image: unnamed (2).jpg_4:5 (299 KB)
+      URL: https://tpc.googlesyndication.com/simgad/13014897111352065802
+    [PORTRAIT_MARKETING_IMAGE] (ENABLED) Image: unnamed (3).jpg_4:5 (56 KB)
+      URL: https://tpc.googlesyndication.com/simgad/14407855050732731516
+    [PORTRAIT_MARKETING_IMAGE] (ENABLED) Image: unnamed (1).jpg_4:5 (244 KB)
+      URL: https://tpc.googlesyndication.com/simgad/15235028503534890311
+    [BUSINESS_NAME] (ENABLED) Owl & Goose Gifts
+
+======================================================================
+Campaign: 530 G-PMAX | TY INC - BEANIE BABY SEGMENT | MCVA | $100 | US (Status: ENABLED)
+======================================================================
+
+  Asset Group: AG1 | Beanie Babies (Status: ENABLED)
+  --------------------------------------------------
+    [HEADLINE] (ENABLED) Unbeatable Selection
+    [HEADLINE] (ENABLED) U.S. Orders Ship Free-$100+
+    [HEADLINE] (ENABLED) Join Our Rewards Program
+    [HEADLINE] (ENABLED) Take 10% Off Your First Order
+    [HEADLINE] (ENABLED) It's Cuteness Overload Here
+    [HEADLINE] (ENABLED) Shop Top Beanie Babies Store.
+    [HEADLINE] (ENABLED) Shop Huge Beanie Babies Store.
+    [HEADLINE] (ENABLED) Get Your New Favorite Beanie
+    [HEADLINE] (ENABLED) It's Beanie Baby Season Here
+    [HEADLINE] (ENABLED) Massive Selection-Ty Products
+    [HEADLINE] (ENABLED) Browse Beanie Collection
+    [HEADLINE] (ENABLED) Your Beanie Is Here.
+    [HEADLINE] (ENABLED) So Many Beanie Babies In Stock
+    [HEADLINE] (ENABLED) Offering Beanie Babies
+    [HEADLINE] (ENABLED) Grab The Perfect Beanie Now
+    [LONG_HEADLINE] (ENABLED) Owl & Goose Gifts - shop at a family toy store selling Beanie Babies and other fun gifts.
+    [LONG_HEADLINE] (ENABLED) Small town shop with bigtime savings - Owl and Goose Gifts
+    [LONG_HEADLINE] (ENABLED) Discover Owl & Goose Gifts - With a top selection of Beanie Babies & more. Shop now!
+    [LONG_HEADLINE] (ENABLED) Find the perfect Beanie now - From one of the largest squishmallow shops around.
+    [LONG_HEADLINE] (ENABLED) Shop a massive collection of Beanies and find yours now.
+    [DESCRIPTION] (ENABLED) Welcome to Owl & Goose Gifts' Store.
+    [DESCRIPTION] (ENABLED) Shop This Toy Superstore and Home for So Many Beanies.
+    [DESCRIPTION] (ENABLED) We Are a Small Family Shop Selling Beanie Babies and Many Fun Gift Products
+    [DESCRIPTION] (ENABLED) Discover Owl & Goose Gifts - With Big Selection Of Beanies & So Much More. Shop Now.
+    [DESCRIPTION] (ENABLED) Find New Perfect Beanie Babies - From One Of The Largest Squishmallow Shops Around.
+    [MARKETING_IMAGE] (ENABLED) Image: 44009_1400x700px_1.91:1.jpg (37 KB)
+      URL: https://tpc.googlesyndication.com/simgad/11070537668576948986
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: stitchbouncer.jpg (72 KB)
+      URL: https://tpc.googlesyndication.com/simgad/5843043060333958604
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: 44009.jpg (54 KB)
+      URL: https://tpc.googlesyndication.com/simgad/427864504591175716
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: buffhusky.jpg (61 KB)
+      URL: https://tpc.googlesyndication.com/simgad/146283915593494969
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: minniebouncer.jpg (96 KB)
+      URL: https://tpc.googlesyndication.com/simgad/3917150652138548180
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: minnie.jpg (62 KB)
+      URL: https://tpc.googlesyndication.com/simgad/7452839333813559539
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: purrybouncer.jpg (83 KB)
+      URL: https://tpc.googlesyndication.com/simgad/435460045722048715
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: bingo.jpg (54 KB)
+      URL: https://tpc.googlesyndication.com/simgad/15212058357014986793
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: checkersbouncer.jpg (93 KB)
+      URL: https://tpc.googlesyndication.com/simgad/6644978693284753842
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: mysticbouncer.jpg (76 KB)
+      URL: https://tpc.googlesyndication.com/simgad/3306260341645820378
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: supermanbouncer.jpg (74 KB)
+      URL: https://tpc.googlesyndication.com/simgad/10450832444914256566
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: hpbouncer.jpg (71 KB)
+      URL: https://tpc.googlesyndication.com/simgad/7587848570955213898
+    [LOGO] (ENABLED) Image: OG-LOGO-300px_1:1.png (20 KB)
+      URL: https://tpc.googlesyndication.com/simgad/8645972145629555404
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Shop Huge Beanie Babies Store.
+      https://www.youtube.com/watch?v=6ktpl7-avMI
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Shop Huge Beanie Babies Store.
+      https://www.youtube.com/watch?v=S5V6OjcPHc8
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Shop Huge Beanie Babies Store.
+      https://www.youtube.com/watch?v=iMGBX-fUhuw
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Shop Huge Beanie Babies Store.
+      https://www.youtube.com/watch?v=sF2ilWoASj0
+    [BUSINESS_NAME] (ENABLED) Owl & Goose Gifts
+
+======================================================================
+Campaign: 540 G-PMAX | AURORA - PALM PALS SEGMENT | MCVA | $100 | US (Status: ENABLED)
+======================================================================
+
+  Asset Group: AG1 | Palm Pals (Status: ENABLED)
+  --------------------------------------------------
+    [HEADLINE] (ENABLED) Unbeatable Selection
+    [HEADLINE] (ENABLED) U.S. Orders Ship Free-$100+
+    [HEADLINE] (ENABLED) Join Our Rewards Program
+    [HEADLINE] (ENABLED) Take 10% Off Your First Order
+    [HEADLINE] (ENABLED) It's Cuteness Overload Here
+    [HEADLINE] (ENABLED) Shop Huge Palm Pals Store
+    [HEADLINE] (ENABLED) Offering Palm Pals
+    [HEADLINE] (ENABLED) Get Your New Palm Pals
+    [HEADLINE] (ENABLED) It's Palm Pals Season Here
+    [HEADLINE] (ENABLED) Massive Selection Pal Pals
+    [HEADLINE] (ENABLED) Grab The Perfect Palm Pal
+    [HEADLINE] (ENABLED) Browse Palm Pal Collection
+    [HEADLINE] (ENABLED) Your Palm Pal Is Here.
+    [HEADLINE] (ENABLED) So Many Palm Pals In Stock
+    [HEADLINE] (ENABLED) Shop Top Palm Pals Store
+    [LONG_HEADLINE] (ENABLED) Small town shop with bigtime savings - Owl and Goose Gifts
+    [LONG_HEADLINE] (ENABLED) Owl & Goose Gifts - shop at a family toy store selling Palm Pals and other fun gifts.
+    [LONG_HEADLINE] (ENABLED) Discover Owl & Goose Gifts - With a top selection of Palm Pals & more. Shop now!
+    [LONG_HEADLINE] (ENABLED) Find the perfect Palm Pal now - From one of the largest Palm Pal shops around.
+    [LONG_HEADLINE] (ENABLED) Shop a massive collection of Palm Pals -- find yours now.
+    [DESCRIPTION] (ENABLED) Welcome to Owl & Goose Gifts' Store.
+    [DESCRIPTION] (ENABLED) Shop This Toy Superstore and Home for So Many Palm Pals.
+    [DESCRIPTION] (ENABLED) We Are a Small Family Shop Selling Palm Pals and Many Fun Gift Products
+    [DESCRIPTION] (ENABLED) Discover Owl & Goose Gifts - With Big Selection Of Palm Pals & So Much More. Shop Now.
+    [DESCRIPTION] (ENABLED) Find New Perfect Palm Pals - From One Of The Largest Palm Pal Shops Around.
+    [MARKETING_IMAGE] (ENABLED) Image: holidays2023_1.91:1.png (1007 KB)
+      URL: https://tpc.googlesyndication.com/simgad/837202305305869859
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: holidays2023_1:1.png (350 KB)
+      URL: https://tpc.googlesyndication.com/simgad/7084573351962537561
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: unknown - 2025-11-08 02:25:03_1:1 (142 KB)
+      URL: https://tpc.googlesyndication.com/simgad/8238948450526271913
+    [LOGO] (ENABLED) Image: OG-LOGO-300px_1:1.png (20 KB)
+      URL: https://tpc.googlesyndication.com/simgad/8645972145629555404
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Take 10% Off Your First Order
+      https://www.youtube.com/watch?v=7a11uKq-hjw
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Take 10% Off Your First Order
+      https://www.youtube.com/watch?v=1By3xr-99HQ
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Take 10% Off Your First Order
+      https://www.youtube.com/watch?v=BfF5DiN2pQo
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Take 10% Off Your First Order
+      https://www.youtube.com/watch?v=Ma4ZqT8ZjxY
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Take 10% Off Your First Order
+      https://www.youtube.com/watch?v=tXX6OxKuwAU
+    [PORTRAIT_MARKETING_IMAGE] (ENABLED) Image: holidays2023_4:5.png (305 KB)
+      URL: https://tpc.googlesyndication.com/simgad/8588118965701825986
+    [BUSINESS_NAME] (ENABLED) Owl & Goose Gifts
+
+======================================================================
+Campaign: 550 G-PMAX | Sekiguchi SEGMENT | MCVA | $150 > $175 Dec 6, Target $200 - was $100 | US (Status: ENABLED)
+======================================================================
+
+  Asset Group: AG1 | Monchhichis (Status: ENABLED)
+  --------------------------------------------------
+    [HEADLINE] (ENABLED) Unbeatable Selection
+    [HEADLINE] (ENABLED) U.S. Orders Ship Free-$100+
+    [HEADLINE] (ENABLED) Join Our Rewards Program
+    [HEADLINE] (ENABLED) Take 10% Off Your First Order
+    [HEADLINE] (ENABLED) It's Cuteness Overload Here
+    [HEADLINE] (ENABLED) Shop Monchhichi Store
+    [HEADLINE] (ENABLED) Offering Monchhichis
+    [HEADLINE] (ENABLED) Get Your New Monchhichis
+    [HEADLINE] (ENABLED) It's Monchhichi Season Here
+    [HEADLINE] (ENABLED) Massive Selection Monchhichis
+    [HEADLINE] (ENABLED) Grab The Perfect Monchhichis
+    [HEADLINE] (ENABLED) So Many Monchhichis In Stock
+    [HEADLINE] (ENABLED) Shop Top Monchhichi Store
+    [HEADLINE] (ENABLED) Browse Monchhichi Collection
+    [HEADLINE] (ENABLED) Your MonchhichiIs Here
+    [LONG_HEADLINE] (ENABLED) Small town shop with bigtime savings - Owl and Goose Gifts
+    [LONG_HEADLINE] (ENABLED) Owl & Goose Gifts - shop at a family toy store selling Palm Pals and other fun gifts.
+    [LONG_HEADLINE] (ENABLED) Discover Owl & Goose Gifts - With a top selection of Monchhichis & more. Shop now!
+    [LONG_HEADLINE] (ENABLED) Shop a massive collection of Monchhichis -- find yours now.
+    [LONG_HEADLINE] (ENABLED) Find the perfect Monchhichi now - From one of the largest Palm Pal shops around.
+    [DESCRIPTION] (ENABLED) Welcome to Owl & Goose Gifts' Store.
+    [DESCRIPTION] (ENABLED) Shop This Toy Superstore and Home for So Many Monchhichi.
+    [DESCRIPTION] (ENABLED) We Are a Small Family Shop Selling Monchhichis and Many Fun Gift Products
+    [DESCRIPTION] (ENABLED) Discover Owl & Goose Gifts - With Big Selection Of Monchhichis & So Much More. Shop Now.
+    [DESCRIPTION] (ENABLED) Find New Perfect Monchhichis - From One Of The Largest Palm Pal Shops Around.
+    [MARKETING_IMAGE] (ENABLED) Image: 206056569_m_1.91:1.jpg (165 KB)
+      URL: https://tpc.googlesyndication.com/simgad/17313300635207886105
+    [MARKETING_IMAGE] (ENABLED) Image: 230318374_1.9108.jpg (816 KB)
+      URL: https://tpc.googlesyndication.com/simgad/14535392539860376585
+    [MARKETING_IMAGE] (ENABLED) Image: stockee231042478_1.91:1.jpg (746 KB)
+      URL: https://tpc.googlesyndication.com/simgad/2876054400192654976
+    [MARKETING_IMAGE] (ENABLED) Image: 170200013_1.9108.jpg (319 KB)
+      URL: https://tpc.googlesyndication.com/simgad/10690091873083255367
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: 170200013_1.jpg (252 KB)
+      URL: https://tpc.googlesyndication.com/simgad/16296992475960803760
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: 240600044_1.jpg (976 KB)
+      URL: https://tpc.googlesyndication.com/simgad/8131898652752645706
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: 230318374_1.jpg (878 KB)
+      URL: https://tpc.googlesyndication.com/simgad/6874442628304448250
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: 206056569_m.jpg (641 KB)
+      URL: https://tpc.googlesyndication.com/simgad/7186613350805894974
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: stockee231042478_1:1.jpg (1401 KB)
+      URL: https://tpc.googlesyndication.com/simgad/3270307401812429379
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Take 10% Off Your First Order
+      https://www.youtube.com/watch?v=9wYUSENi7F0
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Take 10% Off Your First Order
+      https://www.youtube.com/watch?v=ACdOOgcxL5I
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Take 10% Off Your First Order
+      https://www.youtube.com/watch?v=ce9SC4V3Fnk
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Take 10% Off Your First Order
+      https://www.youtube.com/watch?v=PUYHY89oD7o
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Take 10% Off Your First Order
+      https://www.youtube.com/watch?v=qFwWBuNVyD4
+    [PORTRAIT_MARKETING_IMAGE] (ENABLED) Image: 230318374_0.8.jpg (517 KB)
+      URL: https://tpc.googlesyndication.com/simgad/7763920184413913495
+    [PORTRAIT_MARKETING_IMAGE] (ENABLED) Image: 206056569_m_4:5.jpg (293 KB)
+      URL: https://tpc.googlesyndication.com/simgad/13563012735461116609
+    [PORTRAIT_MARKETING_IMAGE] (ENABLED) Image: 240600044_0.8.jpg (926 KB)
+      URL: https://tpc.googlesyndication.com/simgad/16158030855134369095
+    [PORTRAIT_MARKETING_IMAGE] (ENABLED) Image: 170200013_0.8.jpg (233 KB)
+      URL: https://tpc.googlesyndication.com/simgad/2982783385778675710
+    [PORTRAIT_MARKETING_IMAGE] (ENABLED) Image: stockee231042478_4:5.jpg (1087 KB)
+      URL: https://tpc.googlesyndication.com/simgad/9019040094829284108
+
+======================================================================
+Campaign: 560 G-PMAX | EASTER PRODUCTS | MCVAL | $75 | US (Status: ENABLED)
+======================================================================
+
+  Asset Group: 560 PMax | Easter | Jazzware SKUs - Asset Group 2 (ASG2) (Status: ENABLED)
+  --------------------------------------------------
+    [HEADLINE] (ENABLED) Get 10% Off Your First Order
+    [HEADLINE] (ENABLED) More Squish for your Mallows
+    [HEADLINE] (ENABLED) Shop Huge Catalog-Squishmallow
+    [HEADLINE] (ENABLED) Shop A Ton Of Great Plush Toys
+    [HEADLINE] (ENABLED) With An Unbeatable Selection.
+    [HEADLINE] (ENABLED) Find Your New Favorite Plush.
+    [HEADLINE] (ENABLED) Here It's Squishmallow Season.
+    [HEADLINE] (ENABLED) Large Selection-Squishmallows
+    [HEADLINE] (ENABLED) Find The Perfect Plush Now.
+    [HEADLINE] (ENABLED) Sign Up For Rewards Program
+    [HEADLINE] (ENABLED) Shop Squishmallow Collection
+    [HEADLINE] (ENABLED) Experience Cuteness Overload.
+    [HEADLINE] (ENABLED) Discover Perfect Squishmallow
+    [HEADLINE] (ENABLED) So Many Squishmallows In Stock
+    [HEADLINE] (ENABLED) Free Shipping-US Orders-$100+
+    [LONG_HEADLINE] (ENABLED) Owl & Goose Gifts - your small family toy store selling Squishmallows and other fun gifts
+    [LONG_HEADLINE] (ENABLED) Small Town Shop - Big Time Savings with Owl and Goose Gifts
+    [LONG_HEADLINE] (ENABLED) Discover Owl & Goose Gifts - Huge Selection Of Squishmallows & So Much More. Shop Now.
+    [LONG_HEADLINE] (ENABLED) Find Your Perfect Squishmallow Now - From One Of The Largest Squishmallow Shops Around.
+    [LONG_HEADLINE] (ENABLED) Shop Our Massive Collection Of Squishmallows And Find Your Perfect Plush Now.
+    [DESCRIPTION] (ENABLED) Welcome to Owl & Goose Gifts
+    [DESCRIPTION] (ENABLED) We Are a Small Family Shop Selling Squishmallows and Other Fun Gift Products
+    [DESCRIPTION] (ENABLED) Shop This Toy Superstore and Your Home for Squishmallows
+    [DESCRIPTION] (ENABLED) Discover Owl & Goose Gifts - Huge Selection Of Squishmallows & So Much More. Shop Now.
+    [DESCRIPTION] (ENABLED) Find Your Perfect Squishmallow Now - From One Of The Largest Squishmallow Shops Around.
+    [MARKETING_IMAGE] (ENABLED) Image: unnamed (1)_1.9108.jpg (210 KB)
+      URL: https://tpc.googlesyndication.com/simgad/14517653403787420886
+    [MARKETING_IMAGE] (ENABLED) Image: unnamed (3).jpg_1.91:1 (43 KB)
+      URL: https://tpc.googlesyndication.com/simgad/12771598502389603875
+    [MARKETING_IMAGE] (ENABLED) Image: image_picker_9BB18FA7-C3B7-4ABB-8A1D-D706E4285460-54075-000008A262AC55D0.jpg_1.91:1 (54 KB)
+      URL: https://tpc.googlesyndication.com/simgad/868437132364447722
+    [MARKETING_IMAGE] (ENABLED) Image: unnamed (2).jpg_1.91:1 (203 KB)
+      URL: https://tpc.googlesyndication.com/simgad/10942633136804416312
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: 71A7XRZLY-L._AC_SX679_1024x1024.jpg (81 KB)
+      URL: https://tpc.googlesyndication.com/simgad/17221414464125126166
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: unnamed_1.jpg (590 KB)
+      URL: https://tpc.googlesyndication.com/simgad/114229285796960411
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: squishmallows-stuffedtoyeitan75inch-CDS11482246-1_e7963910-506d-41db-847c-a94fbaebc77d_1024x1024.jpg (33 KB)
+      URL: https://tpc.googlesyndication.com/simgad/6294011776860533406
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: unnamed (3)_1.jpg (59 KB)
+      URL: https://tpc.googlesyndication.com/simgad/14169425711031085056
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: unnamed (1)_1.jpg (262 KB)
+      URL: https://tpc.googlesyndication.com/simgad/2188167404937946392
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: image_picker_8EA97DB1-2432-4361-8F28-9F2AE658EBB9-54075-000008A262C2A3AD.jpg_1:1 (70 KB)
+      URL: https://tpc.googlesyndication.com/simgad/4022783120150461169
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: image_picker_09FC9C6B-B846-4846-9890-08AC6ECEAD96-54075-000008A262D6EF47.jpg_1:1 (119 KB)
+      URL: https://tpc.googlesyndication.com/simgad/12241466646914824152
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: image_picker_89D73025-8FE1-4403-ABE2-E77399F3B1E8-54075-000008A263014072.jpg_1:1 (94 KB)
+      URL: https://tpc.googlesyndication.com/simgad/1314229929732609012
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: image_picker_9BB18FA7-C3B7-4ABB-8A1D-D706E4285460-54075-000008A262AC55D0.jpg_1:1 (77 KB)
+      URL: https://tpc.googlesyndication.com/simgad/12688518412708926693
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: unnamed (2).jpg_1:1 (297 KB)
+      URL: https://tpc.googlesyndication.com/simgad/7373964521047224846
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: image_picker_2C9CFCE2-72A1-433B-B7E8-2FEE0EB4A87E-54075-000008A262B75D96.jpg_1:1 (77 KB)
+      URL: https://tpc.googlesyndication.com/simgad/12508793455174762539
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: image_picker_30A5B3BC-BC6E-4F63-9B69-270618406DA6-54075-000008A2628A76BD.jpg_1:1 (105 KB)
+      URL: https://tpc.googlesyndication.com/simgad/11633749799347141558
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Shop A Ton Of Great Plush Toys
+      https://www.youtube.com/watch?v=09cKq4wLyqo
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Shop A Ton Of Great Plush Toys
+      https://www.youtube.com/watch?v=W01YM5kb9og
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Shop A Ton Of Great Plush Toys
+      https://www.youtube.com/watch?v=xKjAVFIkvgE
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Shop A Ton Of Great Plush Toys
+      https://www.youtube.com/watch?v=bvC6W1_HXtA
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Shop A Ton Of Great Plush Toys
+      https://www.youtube.com/watch?v=w7zir7Wdy0I
+    [PORTRAIT_MARKETING_IMAGE] (ENABLED) Image: image_picker_9BB18FA7-C3B7-4ABB-8A1D-D706E4285460-54075-000008A262AC55D0.jpg_4:5 (71 KB)
+      URL: https://tpc.googlesyndication.com/simgad/16941470733999273501
+    [PORTRAIT_MARKETING_IMAGE] (ENABLED) Image: unnamed (2).jpg_4:5 (299 KB)
+      URL: https://tpc.googlesyndication.com/simgad/13014897111352065802
+    [PORTRAIT_MARKETING_IMAGE] (ENABLED) Image: unnamed (3).jpg_4:5 (56 KB)
+      URL: https://tpc.googlesyndication.com/simgad/14407855050732731516
+    [PORTRAIT_MARKETING_IMAGE] (ENABLED) Image: unnamed (1).jpg_4:5 (244 KB)
+      URL: https://tpc.googlesyndication.com/simgad/15235028503534890311
+
+  Asset Group: 560 PMax | Easter | Ty SKUs - Asset Group 1 (ASG1) (Status: ENABLED)
+  --------------------------------------------------
+    [HEADLINE] (ENABLED) Get 10% Off Your First Order
+    [HEADLINE] (ENABLED) More Squish for your Mallows
+    [HEADLINE] (ENABLED) Shop Huge Catalog-Squishmallow
+    [HEADLINE] (ENABLED) Shop A Ton Of Great Plush Toys
+    [HEADLINE] (ENABLED) With An Unbeatable Selection.
+    [HEADLINE] (ENABLED) Find Your New Favorite Plush.
+    [HEADLINE] (ENABLED) Here It's Squishmallow Season.
+    [HEADLINE] (ENABLED) Large Selection-Squishmallows
+    [HEADLINE] (ENABLED) Find The Perfect Plush Now.
+    [HEADLINE] (ENABLED) Sign Up For Rewards Program
+    [HEADLINE] (ENABLED) Shop Squishmallow Collection
+    [HEADLINE] (ENABLED) Experience Cuteness Overload.
+    [HEADLINE] (ENABLED) Discover Perfect Squishmallow
+    [HEADLINE] (ENABLED) So Many Squishmallows In Stock
+    [HEADLINE] (ENABLED) Free Shipping-US Orders-$100+
+    [LONG_HEADLINE] (ENABLED) Owl & Goose Gifts - your small family toy store selling Squishmallows and other fun gifts
+    [LONG_HEADLINE] (ENABLED) Small Town Shop - Big Time Savings with Owl and Goose Gifts
+    [LONG_HEADLINE] (ENABLED) Discover Owl & Goose Gifts - Huge Selection Of Squishmallows & So Much More. Shop Now.
+    [LONG_HEADLINE] (ENABLED) Find Your Perfect Squishmallow Now - From One Of The Largest Squishmallow Shops Around.
+    [LONG_HEADLINE] (ENABLED) Shop Our Massive Collection Of Squishmallows And Find Your Perfect Plush Now.
+    [DESCRIPTION] (ENABLED) Welcome to Owl & Goose Gifts
+    [DESCRIPTION] (ENABLED) We Are a Small Family Shop Selling Squishmallows and Other Fun Gift Products
+    [DESCRIPTION] (ENABLED) Shop This Toy Superstore and Your Home for Squishmallows
+    [DESCRIPTION] (ENABLED) Discover Owl & Goose Gifts - Huge Selection Of Squishmallows & So Much More. Shop Now.
+    [DESCRIPTION] (ENABLED) Find Your Perfect Squishmallow Now - From One Of The Largest Squishmallow Shops Around.
+    [MARKETING_IMAGE] (ENABLED) Image: unnamed (1)_1.9108.jpg (210 KB)
+      URL: https://tpc.googlesyndication.com/simgad/14517653403787420886
+    [MARKETING_IMAGE] (ENABLED) Image: unnamed (3).jpg_1.91:1 (43 KB)
+      URL: https://tpc.googlesyndication.com/simgad/12771598502389603875
+    [MARKETING_IMAGE] (ENABLED) Image: image_picker_9BB18FA7-C3B7-4ABB-8A1D-D706E4285460-54075-000008A262AC55D0.jpg_1.91:1 (54 KB)
+      URL: https://tpc.googlesyndication.com/simgad/868437132364447722
+    [MARKETING_IMAGE] (ENABLED) Image: unnamed (2).jpg_1.91:1 (203 KB)
+      URL: https://tpc.googlesyndication.com/simgad/10942633136804416312
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: 71A7XRZLY-L._AC_SX679_1024x1024.jpg (81 KB)
+      URL: https://tpc.googlesyndication.com/simgad/17221414464125126166
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: unnamed_1.jpg (590 KB)
+      URL: https://tpc.googlesyndication.com/simgad/114229285796960411
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: squishmallows-stuffedtoyeitan75inch-CDS11482246-1_e7963910-506d-41db-847c-a94fbaebc77d_1024x1024.jpg (33 KB)
+      URL: https://tpc.googlesyndication.com/simgad/6294011776860533406
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: unnamed (3)_1.jpg (59 KB)
+      URL: https://tpc.googlesyndication.com/simgad/14169425711031085056
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: unnamed (1)_1.jpg (262 KB)
+      URL: https://tpc.googlesyndication.com/simgad/2188167404937946392
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: image_picker_8EA97DB1-2432-4361-8F28-9F2AE658EBB9-54075-000008A262C2A3AD.jpg_1:1 (70 KB)
+      URL: https://tpc.googlesyndication.com/simgad/4022783120150461169
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: image_picker_09FC9C6B-B846-4846-9890-08AC6ECEAD96-54075-000008A262D6EF47.jpg_1:1 (119 KB)
+      URL: https://tpc.googlesyndication.com/simgad/12241466646914824152
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: image_picker_89D73025-8FE1-4403-ABE2-E77399F3B1E8-54075-000008A263014072.jpg_1:1 (94 KB)
+      URL: https://tpc.googlesyndication.com/simgad/1314229929732609012
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: image_picker_9BB18FA7-C3B7-4ABB-8A1D-D706E4285460-54075-000008A262AC55D0.jpg_1:1 (77 KB)
+      URL: https://tpc.googlesyndication.com/simgad/12688518412708926693
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: unnamed (2).jpg_1:1 (297 KB)
+      URL: https://tpc.googlesyndication.com/simgad/7373964521047224846
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: image_picker_2C9CFCE2-72A1-433B-B7E8-2FEE0EB4A87E-54075-000008A262B75D96.jpg_1:1 (77 KB)
+      URL: https://tpc.googlesyndication.com/simgad/12508793455174762539
+    [SQUARE_MARKETING_IMAGE] (ENABLED) Image: image_picker_30A5B3BC-BC6E-4F63-9B69-270618406DA6-54075-000008A2628A76BD.jpg_1:1 (105 KB)
+      URL: https://tpc.googlesyndication.com/simgad/11633749799347141558
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Shop A Ton Of Great Plush Toys
+      https://www.youtube.com/watch?v=kjyPyGJ47j8
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Shop A Ton Of Great Plush Toys
+      https://www.youtube.com/watch?v=fUaeEguBzqI
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Shop A Ton Of Great Plush Toys
+      https://www.youtube.com/watch?v=lMbiV5EI5k0
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Shop A Ton Of Great Plush Toys
+      https://www.youtube.com/watch?v=2Um3G52hzYY
+    [YOUTUBE_VIDEO] (ENABLED) Video: Owl & Goose Gifts - Shop A Ton Of Great Plush Toys
+      https://www.youtube.com/watch?v=6SYuJeAm5Ko
+    [PORTRAIT_MARKETING_IMAGE] (ENABLED) Image: image_picker_9BB18FA7-C3B7-4ABB-8A1D-D706E4285460-54075-000008A262AC55D0.jpg_4:5 (71 KB)
+      URL: https://tpc.googlesyndication.com/simgad/16941470733999273501
+    [PORTRAIT_MARKETING_IMAGE] (ENABLED) Image: unnamed (2).jpg_4:5 (299 KB)
+      URL: https://tpc.googlesyndication.com/simgad/13014897111352065802
+    [PORTRAIT_MARKETING_IMAGE] (ENABLED) Image: unnamed (3).jpg_4:5 (56 KB)
+      URL: https://tpc.googlesyndication.com/simgad/14407855050732731516
+    [PORTRAIT_MARKETING_IMAGE] (ENABLED) Image: unnamed (1).jpg_4:5 (244 KB)
+      URL: https://tpc.googlesyndication.com/simgad/15235028503534890311

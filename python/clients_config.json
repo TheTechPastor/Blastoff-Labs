@@ -1,0 +1,46 @@
+{
+  "base_path": "/Users/michael/Library/CloudStorage/GoogleDrive-michael@blastofflabs.com/Shared drives/Google Ads CSV/",
+  "days": 30,
+  "clients": {
+    "BCS": {
+      "customer_id": "9134136478",
+      "description": "Business Computer Skills"
+    },
+    "CIG": {
+      "customer_id": "4474701625",
+      "description": "Critical Infrastructure Group"
+    },
+    "DECO": {
+      "customer_id": "5723732398",
+      "description": "Deco TV Frames"
+    },
+    "GOLDS": {
+      "customer_id": "4800005163",
+      "description": "Goldsberry Portz Divorce Law"
+    },
+    "NOET": {
+      "customer_id": "8717271113",
+      "description": "formerly SIER"
+    },
+    "OAG": {
+      "customer_id": "9255741452",
+      "description": "Owl & Goose Gifts"
+    },
+    "OFLC": {
+      "customer_id": "3450914515",
+      "description": "Our Future Learning Center"
+    },
+    "SVTZ": {
+      "customer_id": "4810033340",
+      "description": "ElliotSavitz.com"
+    },
+    "TURF": {
+      "customer_id": "2813510639",
+      "description": "Synthetic Turf of Puget Sound"
+    },
+    "WHAC": {
+      "customer_id": "4411057831",
+      "description": "Western Hearing Aid Center"
+    }
+  }
+}

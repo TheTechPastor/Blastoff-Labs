@@ -1,0 +1,27 @@
+Telescope
+<space>sh - search help
+<space>sk - search keymaps
+<space>sf - search files
+<space>ss - search select
+<space>sw - grep
+<space>sg - live_grep
+<space>sd - search disagnotics
+<space>sr - search resume
+<space>s. - search recent files
+<space>sv - search my Obsidian vault
+<space>sp - open Python Projects folder
+<space>sh - load TODOs in telescope
+<space>hh - fuzzy search for markdown headers
+<space>td - List TODOs in telescope
+<space>tf - List FIXes in telescope
+<space><space> - Find buffers
+
+<space>rp - execute python script in a terminal window
+
+—Harpoon
+<space>a - list and add
+<C-h> - select 1
+<C-t> - select 2
+<C-n> - select 3
+<C-s> - select 4
+<C-e> - telescope/harpoon window

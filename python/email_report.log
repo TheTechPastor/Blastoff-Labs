@@ -1,0 +1,115 @@
+============================================================
+Google Ads Daily Email Report
+============================================================
+[2026-02-09 11:03:03.935480] Loading Google Ads client...
+[2026-02-09 11:03:04.153985] Querying Responsive Search Ads...
+  Found 200 RSA(s)
+  ENABLED: 197 ad(s) -> /Users/michael/Documents/GitHub/MyProjects/Python/rsa_headlines_descriptions_enabled.txt
+  PAUSED: 3 ad(s) -> /Users/michael/Documents/GitHub/MyProjects/Python/rsa_headlines_descriptions_paused.txt
+  REMOVED: 0 ad(s) -> /Users/michael/Documents/GitHub/MyProjects/Python/rsa_headlines_descriptions_removed.txt
+[2026-02-09 11:03:06.845268] Querying Performance Max assets...
+  Found 460 PMAX asset(s)
+
+PMAX assets exported to: /Users/michael/Documents/GitHub/MyProjects/Python/pmax_assets.txt
+[2026-02-09 11:03:08.840709] Querying Performance Max listing groups...
+  Found 2326 listing group filter(s)
+
+PMAX listing groups exported to: /Users/michael/Documents/GitHub/MyProjects/Python/pmax_listing_groups.txt
+
+[2026-02-09 11:03:09.857702] Generated 5 report file(s)
+[2026-02-09 11:03:09.859919] Connecting to Gmail SMTP...
+[2026-02-09 11:03:12.338499] Email sent to steve@blastofflabs.com
+
+[2026-02-09 11:03:12.338583] Report complete.
+============================================================
+Google Ads Daily Email Report
+============================================================
+[2026-02-10 03:30:04.424094] Loading Google Ads client...
+[2026-02-10 03:30:04.630227] Querying Responsive Search Ads...
+  Found 200 RSA(s)
+  ENABLED: 197 ad(s) -> /Users/michael/Documents/GitHub/MyProjects/Python/rsa_headlines_descriptions_enabled.txt
+  PAUSED: 3 ad(s) -> /Users/michael/Documents/GitHub/MyProjects/Python/rsa_headlines_descriptions_paused.txt
+  REMOVED: 0 ad(s) -> /Users/michael/Documents/GitHub/MyProjects/Python/rsa_headlines_descriptions_removed.txt
+[2026-02-10 03:30:06.946611] Querying Performance Max assets...
+  Found 460 PMAX asset(s)
+
+PMAX assets exported to: /Users/michael/Documents/GitHub/MyProjects/Python/pmax_assets.txt
+[2026-02-10 03:30:08.234646] Querying Performance Max listing groups...
+  Found 2326 listing group filter(s)
+
+PMAX listing groups exported to: /Users/michael/Documents/GitHub/MyProjects/Python/pmax_listing_groups.txt
+
+[2026-02-10 03:30:09.332103] Generated 5 report file(s)
+[2026-02-10 03:30:09.334085] Connecting to Gmail SMTP...
+[2026-02-10 03:30:12.767452] Email sent to steve@blastofflabs.com
+
+[2026-02-10 03:30:12.767503] Report complete.
+============================================================
+Google Ads Daily Email Report
+============================================================
+[2026-02-11 03:30:03.572535] Loading Google Ads client...
+[2026-02-11 03:30:03.743788] Querying Responsive Search Ads...
+  Found 200 RSA(s)
+  ENABLED: 197 ad(s) -> /Users/michael/Documents/GitHub/MyProjects/Python/rsa_headlines_descriptions_enabled.txt
+  PAUSED: 3 ad(s) -> /Users/michael/Documents/GitHub/MyProjects/Python/rsa_headlines_descriptions_paused.txt
+  REMOVED: 0 ad(s) -> /Users/michael/Documents/GitHub/MyProjects/Python/rsa_headlines_descriptions_removed.txt
+[2026-02-11 03:30:06.298567] Querying Performance Max assets...
+  Found 460 PMAX asset(s)
+
+PMAX assets exported to: /Users/michael/Documents/GitHub/MyProjects/Python/pmax_assets.txt
+[2026-02-11 03:30:07.530246] Querying Performance Max listing groups...
+  Found 2326 listing group filter(s)
+
+PMAX listing groups exported to: /Users/michael/Documents/GitHub/MyProjects/Python/pmax_listing_groups.txt
+
+[2026-02-11 03:30:08.805549] Generated 5 report file(s)
+[2026-02-11 03:30:08.807517] Connecting to Gmail SMTP...
+[2026-02-11 03:30:11.714755] Email sent to steve@blastofflabs.com
+
+[2026-02-11 03:30:11.714827] Report complete.
+============================================================
+Google Ads Daily Email Report
+============================================================
+[2026-02-12 03:30:04.590994] Loading Google Ads client...
+[2026-02-12 03:30:04.752260] Querying Responsive Search Ads...
+  Found 200 RSA(s)
+  ENABLED: 197 ad(s) -> /Users/michael/Documents/GitHub/MyProjects/Python/rsa_headlines_descriptions_enabled.txt
+  PAUSED: 3 ad(s) -> /Users/michael/Documents/GitHub/MyProjects/Python/rsa_headlines_descriptions_paused.txt
+  REMOVED: 0 ad(s) -> /Users/michael/Documents/GitHub/MyProjects/Python/rsa_headlines_descriptions_removed.txt
+[2026-02-12 03:30:07.586760] Querying Performance Max assets...
+  Found 460 PMAX asset(s)
+
+PMAX assets exported to: /Users/michael/Documents/GitHub/MyProjects/Python/pmax_assets.txt
+[2026-02-12 03:30:08.875879] Querying Performance Max listing groups...
+  Found 2326 listing group filter(s)
+
+PMAX listing groups exported to: /Users/michael/Documents/GitHub/MyProjects/Python/pmax_listing_groups.txt
+
+[2026-02-12 03:30:10.634961] Generated 5 report file(s)
+[2026-02-12 03:30:10.637800] Connecting to Gmail SMTP...
+[2026-02-12 03:30:13.938775] Email sent to steve@blastofflabs.com
+
+[2026-02-12 03:30:13.938853] Report complete.
+============================================================
+Google Ads Daily Email Report
+============================================================
+[2026-02-13 03:30:04.232893] Loading Google Ads client...
+[2026-02-13 03:30:04.418206] Querying Responsive Search Ads...
+  Found 200 RSA(s)
+  ENABLED: 197 ad(s) -> /Users/michael/Documents/GitHub/MyProjects/Python/rsa_headlines_descriptions_enabled.txt
+  PAUSED: 3 ad(s) -> /Users/michael/Documents/GitHub/MyProjects/Python/rsa_headlines_descriptions_paused.txt
+  REMOVED: 0 ad(s) -> /Users/michael/Documents/GitHub/MyProjects/Python/rsa_headlines_descriptions_removed.txt
+[2026-02-13 03:30:06.859782] Querying Performance Max assets...
+  Found 559 PMAX asset(s)
+
+PMAX assets exported to: /Users/michael/Documents/GitHub/MyProjects/Python/pmax_assets.txt
+[2026-02-13 03:30:07.848187] Querying Performance Max listing groups...
+  Found 2478 listing group filter(s)
+
+PMAX listing groups exported to: /Users/michael/Documents/GitHub/MyProjects/Python/pmax_listing_groups.txt
+
+[2026-02-13 03:30:08.972005] Generated 5 report file(s)
+[2026-02-13 03:30:08.975098] Connecting to Gmail SMTP...
+[2026-02-13 03:30:12.106620] Email sent to steve@blastofflabs.com
+
+[2026-02-13 03:30:12.106677] Report complete.
