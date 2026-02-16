@@ -9,6 +9,7 @@ Output structure:
   {base_path}/{client_code}/{campaign_label}/rsa_paused.csv
   {base_path}/{client_code}/{campaign_label}/rsa_removed.csv
   {base_path}/{client_code}/{campaign_label}/pmax_assets.csv
+  {base_path}/{client_code}/{campaign_label}/pmax_resources.csv
   {base_path}/{client_code}/{campaign_label}/pmax_listing_groups.csv
 
 Campaign folder names are auto-derived from the Google Ads campaign name
@@ -45,6 +46,7 @@ from google_ads_query import (
 from sheets_export import (
     build_rsa_rows,
     build_pmax_asset_rows,
+    build_pmax_resource_rows,
     build_pmax_listing_rows,
 )
 
@@ -107,8 +109,39 @@ def write_csv(filepath, rows):
     return len(rows) - 1  # exclude header
 
 
+def prepend_csv(filepath, rows):
+    """Prepend new data rows to an existing CSV file (below its header).
+
+    If the file doesn't exist yet, behaves like write_csv.
+    The header row from *rows* is always used.  New data rows are inserted
+    right after the header, followed by any previous data rows.
+    """
+    header = rows[0]
+    new_data = rows[1:]
+
+    old_data = []
+    if os.path.exists(filepath):
+        with open(filepath, "r", newline="", encoding="utf-8") as f:
+            reader = csv.reader(f)
+            existing = list(reader)
+            if existing:
+                old_data = existing[1:]  # skip old header
+
+    os.makedirs(os.path.dirname(filepath), exist_ok=True)
+    with open(filepath, "w", newline="", encoding="utf-8") as f:
+        writer = csv.writer(f)
+        writer.writerow(header)
+        writer.writerows(new_data)
+        writer.writerows(old_data)
+
+    return len(new_data)
+
+
 def export_campaign_csvs(folder_path, rsa_ads, pmax_assets, pmax_listings, today_str):
-    """Write all 5 CSV files for a single campaign folder.
+    """Write all 6 CSV files for a single campaign folder.
+
+    pmax_assets.csv and pmax_resources.csv prepend new data to existing files
+    so the most recent run is always at the top.
 
     Returns:
         Dict of {filename: row_count}
@@ -122,8 +155,13 @@ def export_campaign_csvs(folder_path, rsa_ads, pmax_assets, pmax_listings, today
         results[filename] = write_csv(os.path.join(folder_path, filename), rows)
 
     rows = build_pmax_asset_rows(pmax_assets, today_str)
-    results["pmax_assets.csv"] = write_csv(
+    results["pmax_assets.csv"] = prepend_csv(
         os.path.join(folder_path, "pmax_assets.csv"), rows
+    )
+
+    rows = build_pmax_resource_rows(pmax_assets, today_str)
+    results["pmax_resources.csv"] = prepend_csv(
+        os.path.join(folder_path, "pmax_resources.csv"), rows
     )
 
     rows = build_pmax_listing_rows(pmax_listings, today_str)
@@ -239,7 +277,8 @@ def main():
             print(f"\n  {code} ({desc}) — customer {cid}")
             print(f"    Output: {base_path}{code}/<campaign>/")
             print(f"    Files per campaign: rsa_enabled.csv, rsa_paused.csv, "
-                  f"rsa_removed.csv, pmax_assets.csv, pmax_listing_groups.csv")
+                  f"rsa_removed.csv, pmax_assets.csv, pmax_resources.csv, "
+                  f"pmax_listing_groups.csv")
         print("\nRun without --dry-run to query the API and write CSVs.")
         return 0
 

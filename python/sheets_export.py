@@ -110,20 +110,52 @@ def build_rsa_rows(rsa_ads, status_filter, today_str):
 def build_pmax_asset_rows(assets, today_str):
     """
     Build header + data rows for PMax Assets tab.
-    One row per asset.
+    One row per date + campaign + asset group.
+    All text/name values are semicolon-separated in a single cell.
+    Status and Field Type columns are omitted.
     """
-    header = [
-        "Date", "Campaign", "Asset Group", "Field Type", "Status",
-        "Text / Name", "URL",
-    ]
+    header = ["Date", "Campaign", "Asset Group", "Text / Name"]
+    rows = [header]
+
+    # Group assets by (campaign, asset_group)
+    groups = {}
+    for a in assets:
+        key = (a["campaign_name"], a["asset_group_name"])
+        groups.setdefault(key, []).append(a)
+
+    for (campaign, asset_group), group_assets in groups.items():
+        texts = []
+        for a in group_assets:
+            if a["text"]:
+                texts.append(a["text"])
+            elif a["image_url"]:
+                size_kb = a["image_file_size"] / 1024 if a["image_file_size"] else 0
+                texts.append(f"{a['asset_name'] or 'Unnamed'} ({size_kb:.0f} KB)")
+            elif a["youtube_video_id"]:
+                texts.append(a["youtube_video_title"] or "Unnamed")
+            else:
+                texts.append(a["asset_name"] or "Unnamed")
+
+        rows.append([
+            today_str,
+            campaign,
+            asset_group,
+            "; ".join(texts),
+        ])
+
+    return rows
+
+
+def build_pmax_resource_rows(assets, today_str):
+    """
+    Build header + data rows for PMax Resources tab.
+    One row per asset that has a URL (images and videos).
+    """
+    header = ["Date", "Campaign", "Asset Group", "Text / Name", "URL"]
     rows = [header]
 
     for a in assets:
-        # Determine display text
-        if a["text"]:
-            display = a["text"]
-            url = ""
-        elif a["image_url"]:
+        if a["image_url"]:
             size_kb = a["image_file_size"] / 1024 if a["image_file_size"] else 0
             display = f"{a['asset_name'] or 'Unnamed'} ({size_kb:.0f} KB)"
             url = a["image_url"]
@@ -131,15 +163,12 @@ def build_pmax_asset_rows(assets, today_str):
             display = a["youtube_video_title"] or "Unnamed"
             url = f"https://www.youtube.com/watch?v={a['youtube_video_id']}"
         else:
-            display = a["asset_name"] or "Unnamed"
-            url = ""
+            continue
 
         rows.append([
             today_str,
             a["campaign_name"],
             a["asset_group_name"],
-            a["field_type"],
-            a["asset_status"],
             display,
             url,
         ])
