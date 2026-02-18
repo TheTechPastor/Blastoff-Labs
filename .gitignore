@@ -16,3 +16,7 @@ venv/
 
 # macOS
 .DS_Store
+
+# Google Ads credentials
+python/google-ads.yaml
+python/google-ads_v001 copy.yaml
