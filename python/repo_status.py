@@ -12,6 +12,7 @@ REPOS = [
     "Coast-Guard",
     "Kingsway",
     "Tersiocity",
+    "techpastorsolutions",
 ]
 
 BASE_DIR = Path.home() / "Documents" / "GitHub"
