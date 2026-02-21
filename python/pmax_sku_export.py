@@ -52,6 +52,7 @@ QUERY = """
     FROM asset_group_listing_group_filter
     WHERE campaign.advertising_channel_type = 'PERFORMANCE_MAX'
       AND asset_group_listing_group_filter.type = 'UNIT_INCLUDED'
+      AND asset_group.status = 'ENABLED'
     ORDER BY campaign.name, asset_group.name
 """
 
