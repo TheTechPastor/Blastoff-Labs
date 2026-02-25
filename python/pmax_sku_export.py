@@ -3,10 +3,11 @@
 pmax_sku_export.py
 
 Export PMAX asset group → SKU mapping for all accounts that have PMAX campaigns.
+Only SKUs where custom_label0 = '1' (the "approved" label) are included.
 Columns: campaign, asset_group, shopify_sku
 
 Folder structure:
-  Google Ads CSV / {CLIENT} / {campaign_name} / pmax_sku_{timestamp}.csv
+  Google Ads CSV / {CLIENT} / {campaign_name} / pmax_sku_{customer_id}_{timestamp}.csv
 
 One combined all-accounts CSV is also written to the Google Ads CSV root.
 """
@@ -65,17 +66,42 @@ def safe_dirname(name):
     return name[:80]                             # cap length
 
 
+def get_approved_item_ids(svc, customer_id):
+    """Return set of item IDs where custom_label0 = '1' (the 'approved' label).
+
+    Returns None if the query fails (e.g. no Merchant Center linked), in which
+    case the caller should skip filtering rather than silently drop all SKUs.
+    """
+    query = """
+        SELECT
+            shopping_product.item_id,
+            shopping_product.custom_label0
+        FROM shopping_product
+        WHERE shopping_product.custom_label0 = '1'
+    """
+    try:
+        rows = list(svc.search(customer_id=str(customer_id), query=query))
+        return {row.shopping_product.item_id for row in rows}
+    except GoogleAdsException:
+        return None
+
+
 def get_pmax_sku_records(svc, customer_id):
-    """Return list of {campaign, asset_group, shopify_sku} dicts, or (None, errors)."""
+    """Return list of {campaign, asset_group, shopify_sku} dicts filtered to
+    approved SKUs (custom_label0 = '1'), or (None, errors) on API failure."""
     try:
         rows = list(svc.search(customer_id=str(customer_id), query=QUERY))
     except GoogleAdsException as ex:
         return None, [e.message for e in ex.failure.errors]
 
+    approved_ids = get_approved_item_ids(svc, customer_id)
+
     records = []
     for row in rows:
         sku = row.asset_group_listing_group_filter.case_value.product_item_id.value
         if not sku:
+            continue
+        if approved_ids is not None and sku not in approved_ids:
             continue
         records.append({
             "campaign":    row.campaign.name,
@@ -143,7 +169,7 @@ def main():
             for r in camp_records:
                 r["run_date"] = run_date
             campaign_dir = os.path.join(client_dir, safe_dirname(campaign_name))
-            filename     = f"pmax_sku_{timestamp}.csv"
+            filename     = f"pmax_sku_{cid}_{timestamp}.csv"
             full_path    = write_csv(camp_records, os.path.join(campaign_dir, filename))
             print(f"    [{len(camp_records):>4} SKUs]  {campaign_name}")
             print(f"             → .../{code}/{safe_dirname(campaign_name)}/{filename}")

@@ -48,6 +48,12 @@ from sheets_export import (
     build_pmax_asset_rows,
     build_pmax_resource_rows,
     build_pmax_listing_rows,
+    build_pmax_asset_rows_for_sheets,
+    build_pmax_listing_rows_for_sheets,
+    connect_sheets,
+    get_or_create_worksheet,
+    write_rows_to_sheet,
+    prepend_rows_to_sheet,
 )
 
 CONFIG_FILE = os.path.join(SCRIPT_DIR, "clients_config.json")
@@ -172,6 +178,25 @@ def export_campaign_csvs(folder_path, rsa_ads, pmax_assets, pmax_listings, today
     return results
 
 
+def write_pmax_to_sheets(spreadsheet_name, pmax_assets, pmax_listings, today_str):
+    """Write PMax Assets and PMax Listing Groups tabs to a Google Sheet.
+
+    Campaign names are shortened (e.g. '500 G-PMAX | ...' -> '500G-pmax').
+    Image URL cells use =IMAGE("url") formulas.
+    """
+    spreadsheet = connect_sheets(spreadsheet_name)
+
+    tabs = [
+        ("PMax Assets", build_pmax_asset_rows_for_sheets(pmax_assets, today_str)),
+        ("PMax Listing Groups", build_pmax_listing_rows_for_sheets(pmax_listings, today_str)),
+    ]
+
+    for tab_name, rows in tabs:
+        ws = get_or_create_worksheet(spreadsheet, tab_name, clear=False)
+        count = prepend_rows_to_sheet(ws, rows)
+        print(f"    Sheets '{tab_name}': {count} new row(s) prepended")
+
+
 def process_client(ga_client, client_code, client_config, base_path, days, today_str):
     """Query and export all data for a single client."""
     customer_id = client_config["customer_id"].replace("-", "")
@@ -220,6 +245,15 @@ def process_client(ga_client, client_code, client_config, base_path, days, today
 
         for filename, count in results.items():
             print(f"    {filename}: {count} row(s)")
+
+    # ── Google Sheets export (PMax only) ──────────────────────────────────────
+    spreadsheet_name = client_config.get("spreadsheet_name")
+    if spreadsheet_name:
+        print(f"\n  Writing PMax data to Google Sheet '{spreadsheet_name}'...")
+        try:
+            write_pmax_to_sheets(spreadsheet_name, pmax_assets, pmax_listings, today_str)
+        except Exception as e:
+            print(f"  WARNING: Could not write to Google Sheets: {e}")
 
 
 def main():
